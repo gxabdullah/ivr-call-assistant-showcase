@@ -1,0 +1,9 @@
+IVR Call Assistant | Showcase terms
+Copyright 2026 GxAbdullah. All rights reserved in the original materials.
+
+You may view this showcase, link to it and use the sharing and fork features
+provided under GitHub's Terms of Service. No additional licence is granted
+to reproduce, redistribute, resell or rebrand these materials, or to imply
+endorsement by the developer. Rights under applicable law remain unaffected.
+Third-party names and materials belong to their respective owners.
+The extension is distributed separately and is not licensed by this repository.
