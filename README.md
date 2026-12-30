@@ -2,7 +2,7 @@
 
 # IVR Call Assistant
 
-**Version 2.7.0** · Desktop Chrome · Developed by **GxAbdullah**
+**Version 2.7.1** · Desktop Chrome · Developed by **GxAbdullah**
 
 Follow and answer automated phone prompts during an authorised MRemind call. Preview a field through headphones, check the pronunciation and select Play to send just that field.
 
@@ -31,6 +31,8 @@ Incoming captions start automatically on supported calls. **Get permission befor
 **Record calls is off by default.** Enabling it in the toolbar popup records both sides of the current and future supported calls until you switch it off. Only enable it with permission from everyone involved. Check the recording status in the call window. A server-side mute may leave local audio audible in a recording.
 
 Use **Saved recordings** to listen, download WebM audio or delete it. Audio stays in the Chrome profile until deleted or browser data is cleared. Anyone with access to that profile may be able to listen. Delete downloads separately. Never include real call information in a support issue.
+
+The solid red dot means recording is active. A hollow ring means waiting. Hover for details. An amber dot indicates an interruption. To save additional WebM files, open the toolbar, choose Set recording folder, and select Documents. If Chrome restricts that folder, create and select IVR Call Assistant inside Documents. Keep write access enabled. Files use the dialled number when identifiable, otherwise Unknown, followed by local date and time. Check Saved recordings for failed copies. Delete external copies separately. Dismiss the transcript prompt with × without deleting captions. Opening the panel preloads the voice model and valid names and dates prepare locally as you type.
 
 ## Chrome Web Store
 

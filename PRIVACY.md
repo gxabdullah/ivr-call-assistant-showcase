@@ -1,8 +1,14 @@
 # IVR Call Assistant privacy policy
 
-Effective 30 December 2026 · Version 2.7.0 · GxAbdullah
+Effective 31 December 2026 · Version 2.7.1 · GxAbdullah
 
 IVR Call Assistant helps a user communicate with an automated telephone system in the MRemind call window. It is independent of MRemind. Use it only for authorised work and with the permissions required for your calls.
+
+## Folder copies and contact
+
+When recording starts, the extension looks for a visible dialled number in the call interface and stores it with the recording if identified. File names contain this number or Unknown and the local start date and time. The optional folder picker stores a directory handle in extension IndexedDB. With write permission the extension saves additional WebM copies to IVR Call Assistant in the chosen location. Stop saving folder copies removes the stored handle. Delete exported files separately. A synced folder may send these files to your own cloud storage provider. Use an approved location only.
+
+Selecting GxAbdullah opens WhatsApp via wa.me in a new tab without adding call data to the link. Do not send patient details in support messages.
 
 ## What the extension handles
 
@@ -11,7 +17,7 @@ IVR Call Assistant helps a user communicate with an automated telephone system i
 - **Automatic captions.** Incoming audio is transcribed locally by default on every supported call. Pause before connecting if permission is missing. A fresh page load enables captions again. Hold to talk temporarily enables only the existing locally muted call microphone. Chrome may need to download its US English language pack. There is no cloud transcription fallback. Generic insurance phrase hints assist recognition where supported. You can correct finished lines in the panel.
 - **Optional recording.** Record calls is off by default. After confirmation the setting persists locally for this Chrome profile until switched off. It applies to the current and future supported calls. Only enable with all necessary permissions. Incoming and outgoing audio, including speech played into the call, are mixed on the device. A server mute might not silence the local track. No extra microphone is opened. The extension saves WebM audio in its local IndexedDB until deleted or browser storage is cleared or removed. Use Saved recordings to listen, download or delete. These files can include sensitive information. Anyone using the same profile may access them. The extension does not encrypt them separately or upload them.
 
-- **Offline speech.** The offscreen permission runs a bundled worker for Fenrir, Heart and Michael. The selected phrase goes to that worker on this device. The panel keeps prepared audio in memory for replay. Changing voice, clearing fields, closing the panel, detected hangup or the three-minute field timeout clears the preparation cache. Editing a phrase invalidates its cached audio. The worker terminates after one idle minute.
+- **Offline speech.** The offscreen permission runs a bundled worker for Fenrir, Heart and Michael. Opening the panel preloads the model. Names and dates prepare automatically after edits. The selected phrase goes to that worker on this device. The panel keeps prepared audio in memory for replay. Changing voice, clearing fields, closing the panel, detected hangup or the three-minute field timeout clears the preparation cache. Editing a phrase invalidates its cached audio. The worker terminates after three idle minutes.
 
 ## Who receives information
 
