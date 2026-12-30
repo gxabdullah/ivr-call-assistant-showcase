@@ -2,37 +2,38 @@
 
 # IVR Call Assistant
 
-A desktop Chrome extension for MRemind calls, developed by **GxAbdullah**.
+**Version 2.7.0** · Desktop Chrome · Developed by **GxAbdullah**
 
-When an automated phone system asks for an ID, preview it through your headphones. Check the letters and digits, then play just that field into the call.
+Follow and answer automated phone prompts during an authorised MRemind call. Preview a field through headphones, check the pronunciation and select Play to send just that field.
 
-[Watch the 20-second demo](demo.mp4) · [Privacy policy](PRIVACY.md) · [Support](https://github.com/gxabdullah/ivr-call-assistant-showcase/issues)
+[Watch a simulated call](demo.mp4) · [Listen to Fenrir](IVR-Fenrir-Sample.mp3) · [Privacy policy](PRIVACY.md) · [Support](https://github.com/gxabdullah/ivr-call-assistant-showcase/issues)
 
-![Patient panel showing a fictional member ID, name and two dates](patient.png)
+## Prepare your response
 
-## Read provider numbers one digit at a time
+Fenrir is the default US male voice. Michael and Heart are also available. The extension runs speech synthesis on the device. Preview names and dates before the prompt so the audio is ready when you need it. Use **Mute mic here** and **Hold to talk** to answer in your own voice.
 
-Enter a 10-digit NPI or a 9-digit Tax ID. The preview displays the exact order, including repeated digits and leading zeros. The extension checks length and formatting. It does not verify ownership.
+![Patient panel with a fictional member ID, name and dates](patient.png)
+
+## Check each digit
+
+The provider panel reads a 10-digit NPI or 9-digit Tax ID one digit at a time, preserving leading zeros and repeats. The extension checks formatting. Verify the number and the recipient before sending.
 
 ![Provider controls with fictional numbers](provider.png)
 
-## Follow incoming prompts
+## Follow the call
 
-With permission, enable US English captions in the Captions tab. Recognition runs on the device where Chrome supports it. Save the latest transcript as a text file before starting another call. Check important numbers against the original prompt.
+Incoming captions start automatically on supported calls. **Get permission before connecting, or pause captions first.** A fresh page enables them again. Chrome may ask to install a local US English pack. Select a finished line to correct it, then download the transcript before the next call. Check important details against the original audio.
 
-![Incoming captions in a simulated call](captions.png)
+![Editable incoming captions in a simulated call](captions.png)
 
-## Install from the Chrome Web Store
+## Optional recording
 
-**Version 2.4.0 is a preview. No Chrome Web Store listing is live yet.** This repository contains the product guide and demonstration only. GitHub's Download ZIP button downloads these showcase files.
+**Record calls is off by default.** Enabling it in the toolbar popup records both sides of the current and future supported calls until you switch it off. Only enable it with permission from everyone involved. Check the recording status in the call window. A server-side mute may leave local audio audible in a recording.
 
-Once the official listing is available, follow the store link that will be posted here, verify the publisher, select **Add to Chrome** and review the permissions. Pin the extension, reload MRemind and open the assistant in the call window. If you want captions, install the US English pack when prompted and choose **Enable captions** before your call.
+Use **Saved recordings** to listen, download WebM audio or delete it. Audio stays in the Chrome profile until deleted or browser data is cleared. Anyone with access to that profile may be able to listen. Delete downloads separately. Never include real call information in a support issue.
 
-## Before using it at work
+## Chrome Web Store
 
-- Use an approved test call and fictional details first. The demo uses simulated calls and sample data.
-- Use one connected WebRTC call in the top-level portal window. A server-side mute may block all outgoing audio. The local **Mute mic here** control is available for background noise.
-- Check your microphone after playback and clear fields before changing patients.
-- Obtain permission before transcribing. Store downloaded transcripts only in approved locations. Never post real call details in GitHub issues.
+The store listing is pending publication. This showcase contains demonstration materials only. When the official listing is available, use its **Add to Chrome** button, review the permissions and reload MRemind. Use an authorised account, a single call in the top-level window and fictional test data before using the extension at work.
 
 Independent project. No affiliation with or endorsement by MRemind. [Usage terms](LICENSE.txt).
