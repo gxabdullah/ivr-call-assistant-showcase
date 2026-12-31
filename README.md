@@ -42,9 +42,29 @@ Switching sites leaves saved calls and notes in the same Chrome profile. Use sep
 
 ## Demo and screenshots
 
-[Watch a simulated call](demo.mp4) · [Patient panel](patient.png) · [Provider panel](provider.png) · [Captions](captions.png)
+[Watch the 31-second v2.9.0 demo](demo.mp4) · [Download the MP4](https://github.com/gxabdullah/ivr-call-assistant-showcase/raw/refs/heads/main/demo.mp4)
 
-These examples show version 2.7.1. The microphone and recording controls have changed since then.
+The walkthrough uses a simulated call and fictional details. Select a screenshot to see it at full size.
+
+### Website setup
+
+[<img src="setup.png" alt="Connect your HTTPS calling website in version 2.9.0" width="470">](setup.png)
+
+### Patient and provider details
+
+[<img src="patient.png" alt="Patient fields with the green live microphone" width="320">](patient.png)
+[<img src="provider.png" alt="Provider ID and tax ID digit previews" width="320">](provider.png)
+
+### Microphone and recordings
+
+[<img src="muted.png" alt="Red slashed microphone with the Hold to talk control" width="320">](muted.png)
+[<img src="recordings.png" alt="Saved call with a note and MP3 download controls" width="320">](recordings.png)
+
+### Live captions
+
+[<img src="floating.png" alt="Expanded floating caption window" width="550">](floating.png)
+
+[<img src="captions.png" alt="Transcript with editable lines and download button" width="360">](captions.png)
 
 ## Chrome Web Store
 
